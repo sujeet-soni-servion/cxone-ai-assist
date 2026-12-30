@@ -1,7 +1,7 @@
 # Self-service and virtual agents
 Tags: bot
 
-> Illustrative sample written for this training project. Not official NiCE documentation; verify against your tenant and current product help.
+> Illustrative sample written for this training project. verify against your tenant and current product help.
 
 ## Overview
 A virtual agent handles frequent intents over voice or chat and escalates to a live agent with context. It can be connected to CXone through Studio or a bot integration.

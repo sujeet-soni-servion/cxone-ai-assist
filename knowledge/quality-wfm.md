@@ -1,7 +1,7 @@
 # Quality management and workforce management
 Tags: quality, wfm
 
-> Illustrative sample written for this training project. Not official NiCE documentation; verify against your tenant and current product help.
+> Illustrative sample written for this training project. verify against your tenant and current product help.
 
 ## Overview
 Quality management scores recorded interactions with evaluation forms. Workforce management forecasts volume and schedules agents.

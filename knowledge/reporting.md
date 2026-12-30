@@ -1,7 +1,7 @@
 # Reporting and dashboards
 Tags: reporting
 
-> Illustrative sample written for this training project. Not official NiCE documentation; verify against your tenant and current product help.
+> Illustrative sample written for this training project. verify against your tenant and current product help.
 
 ## Overview
 Operational dashboards show real-time queue state; historical reports show service level, average handle time, abandonment and disposition trends.

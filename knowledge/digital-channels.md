@@ -1,7 +1,7 @@
 # Digital channels: chat, email, SMS and social
 Tags: chat, email, sms, social
 
-> Illustrative sample written for this training project. Not official NiCE documentation; verify against your tenant and current product help.
+> Illustrative sample written for this training project. verify against your tenant and current product help.
 
 ## Overview
 Digital channels (web chat, email, SMS, WhatsApp and social messaging) are configured as channel points of contact and routed to digital skills so agents handle them in one workspace.

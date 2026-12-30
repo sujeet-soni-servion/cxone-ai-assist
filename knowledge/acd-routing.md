@@ -1,7 +1,7 @@
 # ACD skills, teams and routing
 Tags: routing
 
-> Illustrative sample written for this training project. Not official NiCE documentation; verify against your tenant and current product help.
+> Illustrative sample written for this training project. verify against your tenant and current product help.
 
 ## Overview
 ACD routing matches queued contacts to agents by skill and proficiency. Teams group agents for supervision and reporting. Priority settings control which queued contact is served first.

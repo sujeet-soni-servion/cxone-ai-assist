@@ -1,7 +1,7 @@
 # Queued callback
 Tags: callback
 
-> Illustrative sample written for this training project. Not official NiCE documentation; verify against your tenant and current product help.
+> Illustrative sample written for this training project. verify against your tenant and current product help.
 
 ## Overview
 Queued callback lets a caller keep their place in queue and be called back when an agent is available, reducing abandonment at peak times.

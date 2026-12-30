@@ -1,7 +1,7 @@
 # CRM integration (Salesforce, ServiceNow, Dynamics, Zendesk)
 Tags: crm
 
-> Illustrative sample written for this training project. Not official NiCE documentation; verify against your tenant and current product help.
+> Illustrative sample written for this training project. verify against your tenant and current product help.
 
 ## Overview
 CRM integration provides screen pop, click-to-dial, automatic activity logging and data lookups during routing. It can be delivered with a prebuilt agent integration or through CXone APIs.

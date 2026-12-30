@@ -1,7 +1,7 @@
 # Call recording, PCI DSS, GDPR and HIPAA considerations
 Tags: recording, compliance
 
-> Illustrative sample written for this training project. Not official NiCE documentation; verify against your tenant and current product help.
+> Illustrative sample written for this training project. verify against your tenant and current product help.
 
 ## Overview
 Recording and data retention must follow consent law and industry rules. Payment card data must not be stored in recordings or transcripts.
