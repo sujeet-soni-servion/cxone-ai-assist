@@ -1,0 +1,4 @@
+{"name": "Vague request, then an undocumented capability",
+ "description": "Shows the clarification route and the manual-review flag.",
+ "turns": ["Our customer service needs to be better.",
+           "We want outbound campaigns and skills-based routing for 60 agents."]}

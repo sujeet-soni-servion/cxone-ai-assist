@@ -1,0 +1,4 @@
+{"name": "Retail voice modernisation",
+ "description": "Voice, IVR, CRM and callback with PCI; a follow-up turn adds email.",
+ "turns": ["We need inbound voice with IVR menus, Salesforce screen pop and queued callback for 120 agents. PCI compliant, go live in 3 months.",
+           "Also add email, and supervisors want real-time dashboards."]}
